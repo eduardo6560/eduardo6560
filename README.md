@@ -10,4 +10,4 @@ Sou estudante de **Engenharia Eletrônica** com foco no desenvolvimento de softw
   - 🐍 **[Desafios em Python](https://github.com):** Coleção de algoritmos, manipulação de arquivos e sistemas em terminal para prática de lógica.
 
 #### 📫 Como me encontrar
-- **LinkedIn:** [Seu Nome no LinkedIn]([https://linkedin.com](https://www.linkedin.com/in/eduardo-matias-korb/))
+- **LinkedIn:** [Eduardo Matias Korb](https://www.linkedin.com/in/eduardo-matias-korb/)
